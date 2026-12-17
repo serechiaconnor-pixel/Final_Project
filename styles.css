@@ -142,9 +142,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .theme-icon { color: var(--accent); font-size: 1.25rem; line-height: 1; }
 .menu-toggle { display: none; }
 
-/*
-   3. Buttons and common sections
- */
+
 .button-row {
   
   display: flex;
@@ -184,7 +182,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
   text-transform: uppercase;
 }
 .section-heading {
-  /* Flexbox balances the section title and introductory copy. */
+  
   display: flex;
   align-items: end;
   justify-content: space-between;
@@ -198,11 +196,9 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .page-hero h1 { max-width: 1100px; font-size: clamp(3.5rem, 8vw, 7rem); }
 .page-hero > p:last-child { max-width: 690px; color: var(--ink-soft); font-size: 1.18rem; }
 
-/* ==============================
-   4. Home page
-   ============================== */
+
 .hero {
-  /* Grid creates a two-column hero with independent text and artwork areas. */
+ 
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(420px, 1.1fr);
   gap: clamp(50px, 7vw, 110px);
@@ -217,7 +213,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .hero-art { position: relative; }
 .hero-art > img { width: 100%; max-height: 680px; border-radius: 180px 180px 28px 28px; box-shadow: var(--shadow); object-fit: cover; }
 .art-caption {
-  /* Flexbox splits the image caption into status and title. */
+
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -234,7 +230,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 }
 .art-caption span { font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; }
 .quick-facts {
-  /* Flexbox presents three compact studio facts in a single row. */
+
   display: flex;
   gap: 0;
   margin: 54px 0 0;
@@ -249,7 +245,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .quick-facts span { color: var(--ink-soft); font-size: 0.72rem; }
 .featured-section { border-top: 1px solid var(--line); }
 .menu-grid {
-  /* Grid gives the featured title more room while preserving a balanced card layout. */
+
   display: grid;
   grid-template-columns: 1.25fr 0.75fr;
   gap: 26px;
@@ -262,7 +258,6 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .tag { display: inline-block; margin-bottom: 12px; color: var(--accent-dark); font-size: 0.7rem; font-weight: 900; letter-spacing: 0.11em; text-transform: uppercase; }
 .values-section { padding-top: 80px; }
 .values-grid {
-  /* Grid forms three equal columns for the studio's core values. */
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   border-top: 1px solid var(--line);
@@ -273,7 +268,6 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .values-grid p { margin: 0; color: var(--ink-soft); }
 .number { display: block; margin-bottom: 50px; color: var(--accent); font-family: Georgia, serif; font-size: 1.1rem; }
 .newsletter {
-  /* Grid aligns newsletter title, description, and action in one strong band. */
   display: grid;
   grid-template-columns: 1.2fr 1fr auto;
   gap: 55px;
@@ -289,12 +283,9 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .newsletter p { margin-bottom: 0; color: #c8d6ce; }
 .newsletter .eyebrow { margin-bottom: 10px; color: #efb86f; }
 
-/* ==============================
-   5. Games page and interactive filter
-   ============================== */
+
 .menu-library { padding-top: 45px; }
 .filter-bar {
-  /* Flexbox keeps the library summary and filter controls aligned. */
   display: flex;
   align-items: end;
   justify-content: space-between;
@@ -306,7 +297,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .filter-bar h2 { margin: 0 0 8px; font-size: 2rem; }
 .filter-bar p { margin: 0; color: var(--ink-soft); }
 .filter-buttons {
-  /* Flexbox lets the menu filters wrap cleanly on narrow screens. */
+
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -314,12 +305,12 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .filter-button { padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: transparent; cursor: pointer; }
 .filter-button:hover, .filter-button.active { border-color: var(--ink); background: var(--ink); color: var(--paper); }
 .menu-list {
-  /* Grid stacks large editorial dish cards with consistent spacing. */
+  
   display: grid;
   gap: 35px;
 }
 .menu-card {
-  /* Grid splits each dish into artwork and detailed information. */
+  
   display: grid;
   grid-template-columns: minmax(320px, 0.9fr) minmax(0, 1.1fr);
   overflow: hidden;
@@ -331,7 +322,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .menu-copy { padding: clamp(34px, 5vw, 70px); }
 .menu-copy > p { color: var(--ink-soft); font-size: 1.04rem; }
 .meta-row {
-  /* Flexbox separates availability and platform metadata. */
+
   display: flex;
   justify-content: space-between;
   gap: 20px;
@@ -343,7 +334,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .feature-list li { margin: 5px 0; padding-left: 8px; }
 .feature-list li::marker { color: var(--accent); }
 .menu-extras {
-  /* Grid gives the sides heading and compact price list equal visual weight. */
+ 
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
   gap: 80px;
@@ -351,7 +342,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 }
 .price-list { margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
 .price-list li {
-  /* Flexbox keeps each menu item and its price on opposite edges. */
+  
   display: flex;
   justify-content: space-between;
   gap: 30px;
@@ -361,14 +352,10 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
 .price-list strong { color: var(--accent-dark); }
 .cta-band { max-width: 900px; margin: 0 auto; padding: 50px 28px 120px; text-align: center; }
 .cta-band p:not(.eyebrow) { max-width: 570px; margin: 0 auto 28px; color: var(--ink-soft); }
-
-/* ==============================
-   6. Studio page
-   ============================== */
 .studio-photo { position: relative; padding-top: 20px; }
 .studio-photo > img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
 .photo-note {
-  /* Flexbox lays out the studio photo caption and location. */
+
   display: flex;
   justify-content: space-between;
   gap: 20px;
@@ -377,7 +364,7 @@ em { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-
   font-size: 0.82rem;
 }
 .story-section {
-  /* Grid supports the editorial split between heading and long-form story. */
+
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
   gap: 100px;
@@ -387,7 +374,6 @@ blockquote { margin: 45px 0 0; padding: 35px 0 0; border-top: 1px solid var(--li
 cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "Trebuchet MS", sans-serif; font-size: 0.8rem; font-style: normal; }
 .principles-section { padding-top: 40px; }
 .principles-list {
-  /* Grid arranges the four studio principles in a clear two-column matrix. */
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   margin: 0;
@@ -396,19 +382,28 @@ cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "T
   list-style: none;
 }
 .principles-list li {
-  /* Flexbox pairs each principle number with its explanatory copy. */
+
   display: flex;
   gap: 35px;
   padding: 44px 50px 44px 0;
   border-bottom: 1px solid var(--line);
 }
-.principles-list li:nth-child(even) { padding-right: 0; padding-left: 50px; border-left: 1px solid var(--line); }
-.principles-list span { color: var(--accent); font-family: Georgia, serif; font-size: 1.15rem; }
-.principles-list p { margin: 0; color: var(--ink-soft); }
+.principles-list li:nth-child(even) { 
+  padding-right: 0; 
+  padding-left: 50px; 
+  border-left: 1px solid var(--line);
+ }
+.principles-list span {
+   color: var(--accent);
+    font-family: Georgia, serif;
+     font-size: 1.15rem; 
+    }
+.principles-list p {
+   margin: 0; 
+   color: var(--ink-soft); 
+  }
 
-/* ==============================
-   7. Journal page
-   ============================== */
+
 .featured-post {
   /* Grid creates an editorial lead story with image and copy side by side. */
   display: grid;
@@ -417,23 +412,59 @@ cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "T
   align-items: center;
   padding-top: 30px;
 }
-.featured-post img { width: 100%; max-height: 580px; border-radius: var(--radius); object-fit: cover; }
-.featured-post p:not(.post-meta) { color: var(--ink-soft); font-size: 1.05rem; }
-.post-meta { margin-bottom: 14px; color: var(--accent-dark); font-size: 0.73rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-.journal-section { padding-top: 45px; }
+.featured-post img { 
+  width: 100%; 
+  max-height: 580px;
+   border-radius: var(--radius);
+    object-fit: cover; 
+  }
+.featured-post p:not(.post-meta) {
+   color: var(--ink-soft);
+    font-size: 1.05rem;
+   }
+.post-meta { 
+  margin-bottom: 14px;
+   color: var(--accent-dark);
+    font-size: 0.73rem;
+     font-weight: 800;
+      letter-spacing: 0.08em;
+       text-transform: uppercase;
+       }
+.journal-section { 
+  padding-top: 45px;
+ }
 .journal-grid {
   /* Grid creates a responsive two-dimensional journal card collection. */
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 25px;
 }
-.post-card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
-.post-card img { width: 100%; margin-bottom: 26px; border-radius: 13px; aspect-ratio: 1.8 / 1; object-fit: cover; }
-.post-card p:not(.post-meta) { color: var(--ink-soft); }
-.post-card a { font-weight: 800; text-decoration-color: var(--accent); text-underline-offset: 4px; }
-.text-post { min-height: 380px; padding: 45px; }
+.post-card { 
+  padding: 24px;
+   border: 1px solid var(--line); 
+   border-radius: var(--radius);
+    background: var(--card); 
+  }
+.post-card img { 
+  width: 100%;
+   margin-bottom: 26px;
+    border-radius: 13px;
+     aspect-ratio: 1.8 / 1;
+      object-fit: cover;
+     }
+.post-card p:not(.post-meta) { 
+  color: var(--ink-soft);
+ }
+.post-card a { 
+  font-weight: 800;
+   text-decoration-color: var(--accent); 
+   text-underline-offset: 4px;
+   }
+.text-post { 
+  min-height: 380px;
+   padding: 45px;
+   }
 .notebook-mark {
-  /* Flexbox centers the decorative journal symbol. */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -446,26 +477,43 @@ cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "T
   font-family: Georgia, serif;
   font-size: 1.35rem;
 }
-
-/* ==============================
-   8. Contact page and form
-   ============================== */
 .contact-layout {
-  /* Grid balances contact details with the newsletter form. */
+
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   gap: 100px;
   padding-top: 45px;
 }
-.contact-options article { padding: 32px 0; border-top: 1px solid var(--line); }
-.contact-options article:first-child { padding-top: 0; border-top: 0; }
-.contact-options h2 { margin-bottom: 10px; font-size: 2rem; }
-.contact-options p:not(.eyebrow) { margin-bottom: 10px; color: var(--ink-soft); }
-.contact-options a { font-weight: 800; text-decoration-color: var(--accent); text-underline-offset: 5px; }
-.signup-panel { padding: clamp(35px, 6vw, 72px); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
-.signup-panel > p:not(.eyebrow) { color: var(--ink-soft); }
+.contact-options article { 
+  padding: 32px 0;
+   border-top: 1px solid var(--line); 
+  }
+.contact-options article:first-child { 
+  padding-top: 0; 
+  border-top: 0; 
+}
+.contact-options h2 {
+   margin-bottom: 10px; 
+   font-size: 2rem; 
+  }
+.contact-options p:not(.eyebrow) {
+   margin-bottom: 10px;
+    color: var(--ink-soft); 
+  }
+.contact-options a { font-weight: 800;
+   text-decoration-color: var(--accent);
+    text-underline-offset: 5px;
+   }
+.signup-panel { 
+  padding: clamp(35px, 6vw, 72px); 
+  border-radius: var(--radius); 
+  background: var(--card);
+   box-shadow: var(--shadow); 
+  }
+.signup-panel > p:not(.eyebrow) { 
+  color: var(--ink-soft);
+ }
 #signup-form {
-  /* Grid stacks labels and fields with consistent vertical rhythm. */
   display: grid;
   gap: 10px;
   margin-top: 35px;
@@ -473,7 +521,6 @@ cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "T
 #signup-form label:not(.checkbox-row) { margin-top: 9px; font-size: 0.82rem; font-weight: 800; }
 #signup-form input[type="text"], #signup-form input[type="email"] { width: 100%; padding: 13px 14px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); color: var(--ink); }
 .checkbox-row {
-  /* Flexbox aligns the consent checkbox with its descriptive text. */
   display: flex;
   align-items: flex-start;
   gap: 10px;
@@ -484,7 +531,6 @@ cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "T
 .checkbox-row input { margin-top: 5px; }
 .form-message { min-height: 26px; margin: 8px 0 0; color: var(--accent-dark); font-weight: 800; }
 .visit-section {
-  /* Grid creates a wide location band with copy and studio artwork. */
   display: grid;
   grid-template-columns: 0.75fr 1.25fr;
   gap: 60px;
@@ -499,11 +545,8 @@ cite { display: block; margin-top: 15px; color: var(--ink-soft); font-family: "T
 .visit-section p:not(.eyebrow), address { color: var(--ink-soft); }
 address { margin-top: 25px; font-style: normal; }
 
-/* ==============================
-   9. Shared footer
-   ============================== */
+
 .site-footer {
-  /* Grid makes the footer's brand and two link columns easy to scan. */
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 70px;
@@ -514,7 +557,6 @@ address { margin-top: 25px; font-style: normal; }
 }
 .footer-brand p { margin-top: 20px; color: var(--ink-soft); }
 .footer-links {
-  /* Grid creates two evenly spaced footer link groups. */
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 35px;
@@ -523,7 +565,6 @@ address { margin-top: 25px; font-style: normal; }
 .footer-links a { display: block; margin: 9px 0; color: var(--ink-soft); font-size: 0.9rem; text-decoration: none; }
 .footer-links a:hover { color: var(--accent); }
 .footer-bottom {
-  /* Flexbox places legal copy and the studio sign-off at opposite edges. */
   display: flex;
   justify-content: space-between;
   grid-column: 1 / -1;
@@ -535,14 +576,10 @@ address { margin-top: 25px; font-style: normal; }
 }
 .footer-bottom p { margin: 0; }
 
-/* ==============================
-   10. Responsive adjustments
-   ============================== */
 @media (max-width: 900px) {
   .site-header { position: relative; flex-wrap: wrap; gap: 15px; width: min(100% - 36px, 1420px); }
   .theme-toggle { margin-left: auto; }
   .menu-toggle {
-    /* Flexbox stacks three bars into a familiar mobile menu symbol. */
     display: flex;
     flex-direction: column;
     gap: 4px;
@@ -553,7 +590,6 @@ address { margin-top: 25px; font-style: normal; }
   }
   .menu-toggle span:not(.sr-only) { width: 23px; height: 2px; background: var(--ink); }
   .site-nav {
-    /* Flexbox switches the navigation to a vertical mobile menu. */
     display: none;
     flex-basis: 100%;
     flex-direction: column;
@@ -563,12 +599,10 @@ address { margin-top: 25px; font-style: normal; }
     padding: 12px 0;
     border-top: 1px solid var(--line);
   }
-  /* Flexbox reveals the already-configured vertical mobile navigation. */
   .site-nav.open { display: flex; }
   .site-nav a { padding: 12px 3px; }
   .site-nav a::after { display: none; }
   .hero {
-    /* Grid collapses the hero to one column for tablet-sized screens. */
     grid-template-columns: 1fr;
     min-height: 0;
     padding-top: 75px;
@@ -594,13 +628,11 @@ address { margin-top: 25px; font-style: normal; }
   .brand span { display: none; }
   .theme-toggle { min-width: 0; }
   .section-heading, .filter-bar, .photo-note {
-    /* Flexbox changes complex rows into readable vertical stacks on phones. */
     flex-direction: column;
     align-items: flex-start;
     gap: 20px;
   }
   .quick-facts {
-    /* Flexbox allows home facts to wrap without horizontal scrolling. */
     flex-wrap: wrap;
   }
   .quick-facts li { min-width: 50%; margin-bottom: 20px; }
